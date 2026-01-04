@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DIV</title>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+    <link href="/src/output.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header>
+    <div></div>
+      <nav
+        class="bg-neutral-primary  w-full z-20 top-0 start-0 border-b border-default navbar"
+      >
+        <div
+          class=" flex flex-wrap items-center justify-around mx-auto py-4"
+        >
+          <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+            <img
+              src="/img/div.png"
+              class="h-10"
+              alt="Flowbite Logo"
+            />
+            <span
+              class="self-center text-xl text-heading font-semibold whitespace-nowrap"
+              ></span
+            >
+          </a>
+          <button
+            data-collapse-toggle="navbar-multi-level-dropdown"
+            type="button"
+            class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary"
+            aria-controls="navbar-multi-level-dropdown"
+            aria-expanded="false"
+          >
+            <span class="sr-only">Open main menu</span>
+            <svg
+              class="w-6 h-6"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-width="2"
+                d="M5 7h14M5 12h14M5 17h14"
+              />
+            </svg>
+          </button>
+          <div
+            class="hidden w-full md:block md:w-auto"
+            id="navbar-multi-level-dropdown"
+          >
+            <ul
+              class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-neutral-primary"
+            >
+              <li>
+                <a
+                  href="#"
+                  class="block py-2 px-3 text-black bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0"
+                  aria-current="page"
+                  >Akademiya</a
+                >
+              </li>
+              <li>
+                <button
+                  id="multiLevelDropdownButton"
+                  data-dropdown-toggle="multi-dropdown"
+                  class="flex items-center justify-between w-full py-2 px-3 rounded font-medium text-heading md:w-auto hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0"
+                >
+                  Tədris
+                  <svg
+                    class="w-4 h-4 ms-1.5"
+                    aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="m19 9-7 7-7-7"
+                    />
+                  </svg>
+                </button>
+                <!-- Dropdown menu -->
+                <div
+                  id="multi-dropdown"
+                  class="z-10 hidden bg-neutral-primary-medium border border-default-medium rounded-base shadow-lg w-44"
+                >
+                  <ul
+                    class="p-2 text-sm text-body font-medium"
+                    aria-labelledby="multiLevelDropdownButton"
+                  >
+                    <li>
+                      <a
+                        href="#"
+                        class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                        >Fullstack Proqramlaşdırma</a
+                      >
+                    </li>
+                    <li>
+                      <button
+                        id="doubleDropdownButton"
+                        data-dropdown-toggle="doubleDropdown"
+                        data-dropdown-placement="right-start"
+                        type="button"
+                        class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                      >
+                        Digital Marketing
+                        <svg
+                          class="h-4 w-4 ms-auto rtl:rotate-180"
+                          aria-hidden="true"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                            d="m9 5 7 7-7 7"
+                          />
+                        </svg>
+                      </button>
+                      <div
+                        id="doubleDropdown"
+                        class="z-10 hidden bg-neutral-primary-medium border border-default-medium rounded-base shadow-lg w-44"
+                      >
+                        <ul
+                          class="p-2 text-sm text-body font-medium"
+                          aria-labelledby="dropdownMultiLevelButton"
+                        >
+                          <li>
+                            <a
+                              href="#"
+                              class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                              >Dərəcəli diplom</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              href="#"
+                              class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                              >Finland təhsil metodu</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              href="#"
+                              class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                              >Bootcamp metodu</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              href="#"
+                              class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                              >Karyera dəstəyi</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                        >Data Science</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                        >AI Engineering</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
+                  >Karyera Mərkəzi</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
+                  >Korparativ</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
+                  >Əlaqə</a
+                >
+              </li>
+            </ul>
+          </div>
+
+
+          <div class="flex flex-wrap justify-between items-center">
+            <div class="flex justify-center items-center">
+                <i class="fa-brands fa-instagram text-xl hdicon"></i>
+                <i class="fa-brands fa-tiktok text-xl hdicon"></i>
+                <i class="fa-brands fa-linkedin text-xl hdicon"></i>
+                <i class="fa-brands fa-facebook text-xl hdicon"></i>
+            </div>
+            <div class="p-2">
+                <select name="" id="">
+                    <option value="">AZE</option>
+                    <option value="">ENG</option>
+                </select>
+            </div>
+            <div>
+                <button id="hdbtn">Müraciət et</button>
+            </div>
+          </div>
+        </div>
+        
+      </nav>
+    </header>
+
+    <main>
+     
+  <section class="text-center px-4">
+    
+    <h1 class="text-6xl lg:text-7xl font-extrabold text-gray-900 leading-tight">
+      3000+ məzun<br>
+      yanılmış ola bilməz.
+    </h1>
+
+    <p class="mt-6 text-gray-400 text-2xl md:text-3xl">
+      Pulsuz demo dərs ilə sına
+    </p>
+    <button
+      type="button"
+      class="mt-8 bg-gray-800 text-white px-8 py-3 rounded-lg text-[14px] md:text-[16px] hover:bg-gray-800 transition"
+    >
+      Sınaq dərsinə yazıl
+    </button>
+
+  </section>
+      <section class="">
+          <img src="/img/banner.png" alt=""  />
+      </section>
+      <section>
+        <div class="py-5">
+          <h1 class="text-4xl lg:text-7xl px-3 font-bold">Hansı sahəni öyrənmək</h1>
+          <h1 class="text-4xl lg:-[text70px] px-3 text-gray-400">ən böyük arzundur?</h1>
+        </div>
+        <div id="cards">
+          <div class="article">
+            <div class="ustpart">
+              <p>12 ay, həftədə 3 gün</p>
+            </div>
+            <div class="altpart">
+              <img src="/img/1750936075_kurslar-ikon.png" alt="" />
+              <h2>Fullstack Proqramlaşdırma</h2>
+              <h4>HTML, CSS, Tailwind, JS, React, NextJS, NodeJS, MongoDB, XML, API, Git, Deployment</h4>
+            </div>
+          </div>
+
+
+          <div class="article " style="background-color: #F7EDAE;">
+            <div class="ustpart">
+              <p>12 ay, həftədə 3 gün</p>
+            </div>
+            <div class="altpart">
+              <img src="/img/1750936075_kurslar-ikon.png" alt="" />
+              <h2>Digital Marketing</h2>
+              <h4>Marketinqə giriş, Rəqəmsal marketinq, SMM, Kontent ilə işləmə, Google Ads və s.</h4>
+            </div>
+          </div>
+
+          <div class="article" style="background-color: #E8DAF9;">
+            <div class="ustpart">
+              <p>12 ay, həftədə 3 gün</p>
+            </div>
+            <div class="altpart">
+              <img src="/img/1750936075_kurslar-ikon.png" alt="" />
+              <h2>Data Science</h2>
+              <h4>Data Science-a giriş, Python, SQL, Data analitika, Machine Learning, Süni intellekt</h4>
+            </div>
+          </div>
+
+          <div class="article" style="background: #E4FCCC;">
+            <div class="ustpart">
+              <p>12 ay, həftədə 3 gün</p>
+            </div>
+            <div class="altpart">
+              <img src="/img/1750936075_kurslar-ikon.png" alt="" />
+              <h2>IT Project Management</h2>
+              <h4>Agile, Waterfall metodları, Project structures, Soft skills, Risk analysis və s.</h4>
+            </div>
+          </div>
+
+          <div class="article" style="background: #D3E4FF;">
+            <div class="ustpart">
+              <p>12 ay, həftədə 3 gün</p>
+            </div>
+            <div class="altpart">
+              <img src="/img/1750936075_kurslar-ikon.png" alt="" />
+              <h2>IT Biznes Analitika</h2>
+              <h4>Agile, Scrum, Requirements, User Stories, BPMN, Jira, SQL, Security, Soft Skills, Product Ownership</h4>
+            </div>
+          </div>
+
+          <div class="article" style="background: #FDDEDE;">
+            <div class="ustpart">
+              <p>12 ay, həftədə 3 gün</p>
+            </div>
+            <div class="altpart">
+              <img src="/img/1750936075_kurslar-ikon.png" alt="" />
+              <h2>AI Engineering</h2>
+              <h4>Python, Machine Learning, Data, Pandas, NumPy, TensorFlow, Computer Vision, NLP, MLOps</h4>
+            </div>
+          </div>
+
+          <div class="article" style="background: #D7E7E3;">
+            <div class="ustpart">
+              <p>12 ay, həftədə 3 gün</p>
+            </div>
+            <div class="altpart">
+              <img src="/img/1750936075_kurslar-ikon.png" alt="" />
+              <h2>Kibertəhlükəsizlik</h2>
+              <h4>Network, Windows/Linux, SIEM, SOC, Threat Detection, Incident Response, Firewall və s.</h4>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div>
+          <h1 class="text-4xl lg:text-7xl px-3 font-bold">Hansı müəllimlər sənə</h1>
+          <h1 class="text-4xl lg:-[text70px] px-3 text-gray-400">arzuladığın təhsili verəcək?</h1>
+        </div>
+        <div class="allteach">
+          <div class="teach">
+            <img src="/img/AnarƏhmədov.png" alt="" />
+            <div>
+              <p class="text-2xl font-bold">Anar Əhmədov</p>
+              <p class="text-gray-500">Strasburqda Researcher kimi fəaliyyət göstərmiş, hazırda PAŞA Sığortada Data Science mütəxəssisi olaraq çalışır</p>
+            </div>
+          </div>
+
+          <div class="teach">
+            <img src="/img/VahidQasim.png" alt="" />
+            <div>
+              <p class="text-2xl font-bold">Vahid Qasım, MBA</p>
+              <p class="text-gray-500">İT üzrə 18 il təcrübəyə malik, 500-dən çox veb layihənin müəllifi, Sahil IT şirkətinin qurucusudur</p>
+            </div>
+          </div>
+
+          <div class="teach">
+            <img src="/img/TuralRustəmli.png" alt="" />
+            <div>
+              <p class="text-2xl font-bold">Tural Rüstəmli</p>
+              <p class="text-gray-500">7 ildən çox marketinq təcrübəsinə malikdir, 2 kitabın müəllifidir, hazırda Bank Respublika-da rəqəmsal marketinq rəhbəri vəzifəsindədir</p>
+            </div>
+          </div>
+          <div class="teach">
+            <img src="/img/HəsənZeynalov.png" alt="" />
+            <div>
+              <p class="text-2xl font-bold">Həsən Zeynalov</p>
+              <p class="text-gray-500">Böyük Britaniyada distant (remote) Data Scientist olaraq çalışmış, hazırda Kapital Bank-da Data Scientist olaraq çalışır</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div  class="w-max py-5">
+          <img src="/img/divacademy.jpeg" alt="" />
+        </div>
+      </section>
+
+      <section id="iframes">
+        <div class="py-5">
+          <h1 class="text-4xl lg:text-7xl px-3 font-bold">Tələbələr bizim haqda</h1>
+          <h1 class="text-4xl lg:text-[70px] px-3 text-gray-400">nə düşünür?</h1>
+        </div>
+
+        <div class="iframes">
+          <div class="video">
+            <iframe src="https://player.vimeo.com/video/1077609691?h=fdcf143a69&badge=0&autopause=0&player_id=0&app_id=58479" frameborder="0"></iframe>
+          </div>
+
+          <div class="video">
+            <iframe src="https://player.vimeo.com/video/1077569680?title=0&byline=0&portrait=0&badge=0&autopause=0&player_id=0&app_id=58479" frameborder="0"></iframe>
+          </div>
+
+          <div class="video">
+            <iframe src="https://player.vimeo.com/video/1077609759?h=f8bb533646&badge=0&autopause=0&player_id=0&app_id=58479" frameborder="0"></iframe>
+          </div>
+
+          <div class="video">
+            <iframe src="https://player.vimeo.com/video/1077609817?h=2cd64bf757&badge=0&autopause=0&player_id=0&app_id=58479" frameborder="0"></iframe>
+          </div>
+        </div>
+
+      </section>
+
+
+      <section class=" bg-gray-200">
+        <div class="py-5">
+          <h1 class="text-4xl lg:text-7xl px-3 font-bold">Minlərlə uğurlu tələbənin</h1>
+          <h1 class="text-4xl lg:-[text70px] px-3 text-gray-400">bizi seçmə səbəbləri nə idi?</h1>
+        </div>
+        <div>
+          <div class="container">
+          <div class="card">
+            <div class="icon-box">
+              <div class="icon-placeholder">
+                <img src="/img/div6.png" alt="">
+              </div>
+            </div>
+            <p>24/7 açıq mərkəz</p>
+          </div>
+
+          <div class="card">
+            <div class="icon-box">
+              <div class="icon-placeholder">
+                <img src="/img/div5.png" alt="">
+              </div>
+            </div>
+            <p>Finland təhsil metodu</p>
+          </div>
+
+          <div class="card">
+            <div class="icon-box">
+              <div class="icon-placeholder">
+                <img src="/img/div7.png" alt="">
+              </div>
+            </div>
+            <p>Karyera mərkəzi</p>
+          </div>
+
+          <div class="card">
+            <div class="icon-box">
+              <div class="icon-placeholder">
+                <img src="/img/div1.png" alt="">
+              </div>
+            </div>
+            <p>Hər dərs praktiki məşğələ</p>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <section class=" bg-gray-200">
+        <div class="py-5">
+          <h1 class="text-4xl lg:text-7xl px-3 font-bold">Məzunlar</h1>
+          <h1 class="text-4xl lg:-[text70px] px-3 text-gray-400">hara getdi?</h1>
+        </div>
+        <div class="lg:flex justify-evenly items-center gap-1 md:flex ">
+          <div class="bg-white rounded-xl flex flex-col justify-center items-center mezun py-6">
+            <div>
+              <img src="/img/ilahiyye.jpeg" class="pic rounded-lg" alt="">
+            </div>
+            <div class="py-2">
+              <h6 class="font-bold">İlahiyyə Sərdarlı</h6>
+            </div>
+            <div>
+              <img src="/img/bazarstore.png" class="marka"  alt="">
+            </div>
+          </div>
+
+          <div class="bg-white rounded-xl flex flex-col justify-center items-center mezun py-6">
+            <div>
+              <img src="/img/sukur.jpeg" class="pic rounded-lg" alt="">
+            </div>
+            <div class="py-2">
+              <h6 class="font-bold">Şükür İbadov</h6>
+            </div>
+            <div>
+              <img src="/img/kapitalbank.png" class="marka"  alt="">
+            </div>
+          </div>
+
+
+          <div class="bg-white rounded-xl flex flex-col justify-center items-center mezun py-6">
+            <div>
+              <img src="/img/puste.jpeg" class="pic rounded-lg" alt="">
+            </div>
+            <div class="py-2">
+              <h6 class="font-bold">Püstə Sadıqova</h6>
+            </div>
+            <div>
+              <img src="/img/abv.png" class="marka"  alt="">
+            </div>
+          </div>
+
+
+          <div class="bg-white rounded-xl flex flex-col justify-center items-center mezun py-6">
+            <div>
+              <img src="/img/orxan.jpeg" class="pic rounded-lg" alt="">
+            </div>
+            <div class="py-2">
+              <h6 class="font-bold">Orxan Qədirli</h6>
+            </div>
+            <div>
+              <img src="/img/kontakt.png" class="marka" alt="">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="">
+        <div class="py-5">
+          <h1 class="text-4xl lg:text-7xl px-3 font-bold">Partnyor</h1>
+          <h1 class="text-4xl lg:-[text70px] px-3 text-gray-400">və tərəfdaşlarımız.</h1>
+        </div>
+        <div class="w-screen flex  justify-center items-center flex-wrap lg:">
+          <div class="w-max bg-gray-300 cardlog">
+            <img src="/img/ada.png" class="cardlogimg" alt="" />
+          </div>
+          <div class="w-max bg-gray-300 cardlog">
+            <img src="/img/kontakt (1).png" class="" alt="" />
+          </div>
+          <div class="w-max bg-gray-300 cardlog">
+            <img src="/img/dma.png" class="" alt="" />
+          </div>
+          <div class="w-max bg-gray-300 cardlog">
+            <img src="/img/sabahhub.png" class="" alt="" />
+          </div>
+         <div class="w-max bg-gray-300 cardlog">
+            <img src="/img/idda.png" class="" alt="" />
+          </div>
+          <div class="w-max bg-gray-300 cardlog">
+            <img src="/img/kapital-bank.png" class="" alt="" />
+          </div>
+          <div class="w-max bg-gray-300 cardlog">
+            <img src="/img/rinn.png" class="" alt="" />
+          </div>
+          <div class="w-max bg-gray-300 cardlog">
+            <img src="/img/tehsil-assosiasiyasi.png" class="" alt="" />
+          </div>
+          <div class="w-max bg-gray-300 cardlog">
+            <img src="/img/abb.png" class="" alt="" />
+          </div>
+          <div class="w-max bg-gray-300 cardlog">
+            <img src="/img/unibank.png" class="" alt="" />
+          </div>
+          <div class="w-max bg-gray-300 cardlog">
+            <img src="/img/hesabaz.png" class="" alt="" />
+          </div>
+          <div class="w-max bg-gray-300 cardlog">
+            <img src="/img/ulduzum.png" class="" alt="" />
+          </div>
+        </div>
+
+      </section>
+      <section>
+        <div class="py-5">
+          <h1 class="text-4xl lg:text-7xl px-3 font-bold">Dərəcəli diplom</h1>
+          <h1 class="text-4xl lg:-[text70px] px-3 text-gray-400">və sertifikat.</h1>
+        </div>
+        <div class="bg-gray-100 diploma lg:flex justify-center items-center">
+          <div>
+            <img src="/img/diplom2.png" alt="" />
+          </div>
+          <div class="px-2">
+            <h2 class="font-black text-4xl py-6">Çəkdiyin əziyyət hədər olmasın</h2>
+            <p class="text-gray-500 diploma-text ">Təhsilə həvəsi olan ilə daha çox həvəsi olanı fərqləndirmək üçün ədalətli dərəcələndirmə metodu tətbiq etmişik. Davamiyyət, aylıq testlərdən aldığın nəticələr və final layihədə qazandığın bal ilə yekun bal ortaya çıxır və nəticənə uyğun dərəcə ilə diploma sahib olursan.</p>
+            <button id="diploma-btn">Pulsuz sınaq dərsinə yazıl</button>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="py-6">
+          <div class="py-5">
+            <h1 class="text-5xl lg:text-7xl px-3 font-bold">Tədrisin sonuna qədər öyrənə bilməsən</h1>
+            <h1 class="text-5xl lg:text-7xl px-3 text-gray-400">tamamilə ödənişsiz şərtlərlə yenidən təhsil al.</h1>
+          </div>
+          <div class="text-2xl px-2">
+            <p class="py-5">Hər kəsin öyrənmə sürəti eyni deyil. Biz bunu başa düşür və öyrənənədək sənin yanındayıq!</p>
+            <p>Finland təhsil modelinin əsas sütunlarından birini individual qavrama məntiqi və müvafiq həllyönümlü yanaşma təşkil edir. Akademiyada finland metodunun digər prinsipləri kimi, məhz bu xüsusiyyət də tətbiq edilir.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="py-5">
+            <h1 class="text-5xl lg:text-7xl px-3 font-bold">Hansı məkanda</h1>
+            <h1 class="text-5xl lg:text-7xl px-3 text-gray-400">təhsil alacaqsan?</h1>
+        </div>
+
+
+                    <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide wpic">
+              <img src="/img/1.jpg" alt="">
+            </div>
+            <div class="swiper-slide wpic">
+              <img src="/img/2.jpg" alt="">
+            </div>
+            <div class="swiper-slide wpic">
+              <img src="/img/3.jpg" alt="">
+            </div>
+            <div class="swiper-slide wpic">
+              <img src="/img/4.jpg" alt="">
+            </div>
+            <div class="swiper-slide wpic">
+              <img src="/img/5.jpg" alt="">
+            </div>
+            <div class="swiper-slide wpic">
+              <img src="/img/6.jpg" alt="">
+            </div>
+            <div class="swiper-slide wpic">
+              <img src="/img/7.jpg" class="br" alt="">
+            </div>
+            
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </section>
+
+      <section class="">
+        <div class="py-5">
+            <h1 class="text-5xl lg:text-7xl px-3 font-bold">Hansı məkanda</h1>
+            <h1 class="text-5xl lg:text-7xl px-3 text-gray-400">təhsil alacaqsan?</h1>
+        </div>
+        <div class="lg:flex justify-center flex-wrap gap-2 md:flex">
+            <div class="bgimgcard" id="bgimg">
+              <div class="content">
+                  <span class="">Sosial layihələr</span>
+                  <h5>Bölgələrdə gənclər üçün ödənişsiz Microsoft Office dərsləri keçdik</h5>
+              </div>
+            
+            </div>
+
+            <div class="bgimgcard" id="bgimg1">
+              <div class="content">
+                 <span class="">Sosial layihələr</span>
+              <h5>Rəqəmsal dünyada xanımların gücünü ortaya qoyduq</h5>
+              </div>
+             
+            </div>
+
+            <div class="bgimgcard" id="bgimg2">
+              <div class="content">
+                <span class="">Sosial layihələr</span>
+              <h5>Fiziki məhdudiyyətli şəxsləri ödənişsiz təhsillə təmin etdik</h5>
+              </div>
+              
+            </div>
+
+            <div class="bgimgcard" id="bgimg3">
+              <div class="content">
+                   <span class="">Sosial layihələr</span>
+
+              <h5 class="font-bold">40 nəfər həssas əhali qrupu üzvünə ödənişsiz təhsil verdik</h5>
+              </div>
+           
+            </div>
+
+            <div class="bgimgcard" id="bgimg4">
+              <div class="content">
+                   <span class="">Sosial layihələr</span>
+
+              <h5 class="font-bold">70 nəfər şəhid ailəsi və həssas əhali üzvünə pulsuz təhsil verdik</h5>
+              </div>
+           
+            </div>
+
+            <div class="bgimgcard" id="bgimg5">
+              <div class="content">
+                   <span class="">Sosial layihələr</span>
+
+              <h5 class="font-bold">Sahibsiz pişiklərin yemlənməsini həyata keçirdik</h5>
+              </div>
+           
+            </div>
+
+            <div class="bgimgcard" id="bgimg6">
+              <div class="content">
+                   <span class="">Sosial layihələr</span>
+
+              <h5 class="font-bold">İstifadə olunmayan geyimləri ehtiyac sahiblərinə çatdırdıq</h5>
+              </div>
+           
+            </div>
+
+            <div class="bgimgcard" id="bgimg7">
+              <div class="content">
+                   <span class="">Sosial layihələr</span>
+
+              <h5 class="font-bold">Daha yaşıl dünya üçün 50 ağac əkdik</h5>
+              </div>
+           
+            </div>
+        </div>
+      </section>
+
+      <section id="glcmaas">
+        <div class=" bg-white lg:flex justify-around items-center " id="hesab">
+          <div>
+            <h1 class="text-2xl py-5 font-bold px-5">Gələcək maaşını hesabla </h1>
+            <div>
+              <div id="sahe">
+                <select name="" class="selectsahe rounded-xl" >
+                  <option value="">-- Sahəni seç --</option>
+                  <option value="">Fullstack Proqramlaşdırma</option>
+                  <option value="">Backend proqramlasdirma (PHP,Java,Python,NodeJS)</option>
+                  <option value="">Digital Maeketing (SMM)</option>
+                </select>
+              </div>
+              <div class="radiobox">
+                  <p>Necə öyrənəcəksən? </p>
+                  <div class="flex justify-between items-center">
+                    <div>
+                      <input type="radio" name="fav_language" value="Div Academy-də">
+                      <label for="" class="radio"> Div Academy-də</label>
+                    </div>
+                    <div>
+                        <input type="radio"  name="fav_language" value="orta">
+                        <label for="">Özüm</label>    
+                    </div>
+                    <div>
+                        <input type="radio"  name="fav_language" value="ela">
+                        <label for=""> Digər kurslarda</label>
+                    </div>
+                  </div>
+              </div>
+              <div class="border  px-5 range">
+                <p class="text-gray-500 text-sm">Gündə neçə saat məşğul olacaqsan?</p>
+                <input type="text" class="border-0" value="0" />
+                <i>saat</i>
+              </div>
+              <div class="radiobox">
+                  <p>İngilis dili biliyin </p>
+                  <div class="flex justify-between items-center">
+                    <div>
+                      <input type="radio" name="fav_language" value="zeif">
+                      <label for="">Zəif</label>
+                    </div>
+                    <div>
+                        <input type="radio"  name="fav_language" value="orta">
+                        <label for="">Orta</label>    
+                    </div>
+                    <div>
+                        <input type="radio"  name="fav_language" value="ela">
+                        <label for="">Əla</label>
+                    </div>
+                  </div>
+              </div>
+              <div class="border px-5 range ">
+                <p class="text-gray-500 text-sm">Sahə üzrə iş təcrübən</p>
+                <input type="text" class="border-0" value="0" />
+                <i>il</i>
+              </div>
+            </div>
+          </div>
+          <div class=" flex flex-col">
+            <div class="ortmaas ">
+                <div>
+                  <h6 class="text-xl font-bold">Ortalama maaşın</h6>
+                  <span class="text-7xl flex py-4">₼</span>
+                  <hr class="bghr" />
+                </div>
+            
+                <div>
+                  <p class="py-3 text-gray-500">İnvestisiyanın geri dönüş müddəti</p>
+                  <h5 class="text-3xl font-bold">ay</h5>
+                  <p class="text-gray-500 py-3">Gələcək vəzifən</p>
+                  <p class="text-gray-500">Xarici şirkətlərdən iş təklifi alma ehtimalın</p>
+                </div>
+            </div>
+          </div>
+            
+        </div>
+      </section>
+
+      <section>
+        <div class="py-5">
+          <h1 class="text-4xl lg:text-7xl px-3 font-bold">Bizi tövsiyə</h1>
+          <h1 class="text-4xl lg:-[text70px] px-3 text-gray-400">edirlər:</h1>
+        </div>
+        <div class="lg:flex items-start flex-1 flex-wrap container">
+          <div class="articlepart">
+            <img src="/img/jafar.jpeg" alt="">
+            <div class="py-4 px-3">
+              <h3 class="font-bold text-xl">Jafar Najaf</h3>
+              <h5 class="text-gray-500 text-xs py-3">Growth hacker, Chapple.ai startapının təsisçisi</h5>
+              <p>Bu sahədə karyera qurmaq istəyənlər üçün dəyərli seçim olduğunu düşünürəm və öz yaxınlarıma da tövsiyə edirəm.</p>
+            </div>
+          </div>
+
+          <div class="articlepart">
+            <img src="/img/seymur.jpeg"  alt="">
+            <div class="py-4 px-3">
+              <h3 class="font-bold text-xl">Seymur Rasulov</h3>
+              <h5 class="text-gray-500 text-xs py-3">Whelp startapının təsisçisi</h5>
+              <p>Tanıdığım, etibar etdiyim və öz yaxınlarıma da tövsiyə etdiyim IT sektorunda qabacıq akademiyalardan biridir.</p>
+            </div>
+          </div>
+
+           <div class="articlepart">
+            <img src="/img/togrul.jpeg"  alt="">
+            <div class="py-4 px-3">
+              <h3 class="font-bold text-xl">Toğrul Ələkbər</h3>
+              <h5 class="text-gray-500 text-xs py-3">Karyera məsləhətçisi, kouç</h5>
+              <p>Div Academy vizyonunu və yanaşmasını təqdir etdiyim, keyfiyyətinə güvəndiyim bir məkandır..</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="form">
+        <div class="bg-white lg:flex items-center" id="formdiv">
+          <div class="mry">
+            <div class="py-5">
+              <h2 class="text-2xl font-bold"> Sənə yardımçı olmaq üçün buradayıq</h2>
+              <p class="text-sm text-gray-500 py-2">Akademiya və tədris proqramları haqqında daha ətraflı məlumat üçün qeydiyyatdan keç</p>
+            </div>
+            <div>
+              <div class="">
+                <img src="/img/meryem2.png" id="profpic" alt="">
+                <p>Məryəm Xəlilzade</p>
+                <span class="text-gray-500 text-sm"> İnnovativ təhsil üzrə konsultant</span>
+              </div>
+            </div>
+          </div>
+          <div class="lg:flex justify-center items-center flex-col">
+            <h1 class="text-2xl font-bold px-5">İlk addımı at,ödənişsiz sınaq dərsinə yazıl</h1>
+            <form action="" class="flex flex-col justify-center items-center w-full">
+              <input type="text" placeholder="Ad soyadınız:" class="formint" />
+              <input type="text" placeholder="Əlaqə mömrəniz:" class="formint" />
+              <select name="" id="" class="formint">
+                <option value="">Fullstack Proqramlaşdırma</option>
+                <option value="">Data Science</option>
+                <option value="">Digital Marketing</option>
+                <option value="">IT Project Managment</option>
+                <option value="">AI Engineering</option>  
+              </select>
+              <input type="submit" value="Müraciət et" id="submit" />
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+  <div class="footer-container">
+    
+    <div class="footer-brand">
+      <div class="logo">
+        <img src="/img/teqaud-proqrami.png" alt="">
+      </div>
+      <p class="copyright">Copyright © 2026 Div Academy <br> Proqramlaşdırma kursları</p>
+    </div>
+
+    <div class="footer-column">
+      <ul>
+        <li><a href="#">Akademiya haqqında</a></li>
+        <li><a href="#">Finland təhsil metodu</a></li>
+        <li><a href="#">Missiya və vizyon</a></li>
+        <li><a href="#">Vakansiyalar</a></li>
+        <li><a href="#">Sosial məsuliyyət</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Korporativ əməkdaşlıq</a></li>
+        <li><a href="#">Əlaqə</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <ul>
+        <li><a href="#">Fullstack Proqramlaşdırma</a></li>
+        <li><a href="#">Digital Marketing</a></li>
+        <li><a href="#">Data Science</a></li>
+        <li><a href="#">IT Project Management</a></li>
+        <li><a href="#">IT Biznes Analitika</a></li>
+        <li><a href="#">AI Engineering</a></li>
+        <li><a href="#">Kibertəhlükəsizlik</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <p class="phone">Telefon: + (994) 70 256 96 00</p>
+    </div>
+
+  </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script src="index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+  </body>
+</html>
